@@ -1,0 +1,16 @@
+HSC ICT Suggestions Web Platform
+
+Overview:
+The "HSC ICT Suggestions" website is a specialized educational platform designed for Higher Secondary Certificate (HSC) students in Bangladesh. It focuses on the Information and Communication Technology (ICT) subject, specifically tailored for the 2025 and 2026 academic syllabus set by NCTB (National Curriculum and Textbook Board).
+
+Key Objectives:
+The platform aims to shift students away from traditional rote learning by fostering analytical and problem-solving skills. It provides real-life scenario-based creative questions (উদ্দীপক) that test the practical application of theoretical knowledge, aligning with the vision of building a "Smart Bangladesh".
+
+Main Features:
+- Interactive Chapter & Topic Cards: Organized content spanning the six chapters of the HSC ICT syllabus.
+- Dynamic Filtering: A comprehensive search and filter system allowing students to sort suggestions by category, difficulty level, and year.
+- Creative Questions: Access to board-standard questions designed to improve analytical capabilities.
+- Modern User Interface: Built with React, featuring a responsive design, difficulty badges, and a clean layout for an optimal learning experience.
+
+Target Audience:
+HSC students preparing for their ICT board exams in 2025 and 2026, as well as educators looking for structured, modern study materials.

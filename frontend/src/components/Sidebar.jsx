@@ -63,19 +63,6 @@ function Sidebar({ filters, onFilterChange }) {
         </select>
       </div>
 
-      <div className="filter-group">
-        <label className="filter-label">Exam Year</label>
-        <select
-          name="year"
-          className="select-input"
-          value={filters.year}
-          onChange={handleInputChange}
-        >
-          <option value="">সকল সাল</option>
-          <option value="2025">2025</option>
-          <option value="2026">2026</option>
-        </select>
-      </div>
     </aside>
   );
 }

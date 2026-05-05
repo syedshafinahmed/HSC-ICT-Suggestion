@@ -55,7 +55,6 @@ function SuggestionCard({ suggestion, onClick }) {
             <span key={idx} className="tag-item">#{tag}</span>
           ))}
         </div>
-        <span className="year-chip">HSC {suggestion.year}</span>
       </div>
     </article>
   );
